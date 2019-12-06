@@ -1,9 +1,12 @@
 LAB Access
 Use temporary credentials
 
-export AWS_ACCESS_KEY_ID=AKIAI44QH8DHBEXAMPLE
-export AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-export AWS_SESSION_TOKEN=AQoDYXdzEJr...<remainder of security token>
+export AWS_ACCESS_KEY_ID=ASIA45EQOJVUGLVO6S3W
+export AWS_SECRET_ACCESS_KEY=Ftyu/gvtiFZnkWtM9qEKNVYNLtVcJzxDkLkxqO8E
+export AWS_SESSION_TOKEN=FwoGZXIvYXdzEEEaDPB2PCnNErBljsaiRyLQAX7cUcFBmD7nVo1GtVkF1C4pakn3RiDNGD3yN0cxnCYuGtrHKwmRBWenfYnUJD6TcBemviJ18OuQpYXYL0SOMD4UOa+k8PGBuAey6pMoKcuz2BC3ju1v56lb9TIxCwmY6JjgoHEFSwNso5tTAGn5YLLkRYFcMbWQrGov0gSO8jxZEXaEXmWpY/7aTBXf5e3BM/4dafq9ZwGK90BeEfp/3Tv78ehCVUQh6THjhXwj7q+e7s/DcDhQDHkSyid6fGXH0xQn4HYOE3QzdLIHFX2ofMIoyvOp7wUyLdovoxX37CRIG7Es5R0BvaXs5OK81r/6aYqCJrBJIO8PMxiMfe7UEKt+vA/tdA==
+
+AQoDYXdzEJr...<remainder of security token>
+
 aws ec2 describe-instances --region us-west-1
 
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_use-resources.html#using-temp-creds-sdk-ec2-instances
