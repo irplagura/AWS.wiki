@@ -3,3 +3,7 @@ aws iam get-user
 
 aws configure
 aws configure list
+
+
+### CloudFormation
+aws cloudformation describe-stacks --stack-name CodeDeployStack --queryt "Stacks[0].StackStatus" --output text
