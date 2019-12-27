@@ -7,3 +7,20 @@ aws configure list
 
 ### CloudFormation
 aws cloudformation describe-stacks --stack-name CodeDeployStack --queryt "Stacks[0].StackStatus" --output text
+
+
+# Docker
+Authenticate to your docker registry
+ensure you have registry role added for the user running this command
+
+aws ecr get-login --no-include-email --region eu-central-1
+
+docker build -t mydockerrepo .
+
+(create an alias/tag of your docker image)
+docker tag mydockerrepo:latest xxxxxx.dkr.ecr.eu-cental-1.amazonaws.com/mydockerrepo:latest
+
+
+
+
+
