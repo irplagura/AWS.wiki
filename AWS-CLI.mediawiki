@@ -1,0 +1,4 @@
+## IAM
+aws iam get-user
+
+aws configure list
