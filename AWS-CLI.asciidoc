@@ -20,6 +20,10 @@ docker build -t mydockerrepo .
 (create an alias/tag of your docker image)
 docker tag mydockerrepo:latest xxxxxx.dkr.ecr.eu-cental-1.amazonaws.com/mydockerrepo:latest
 
+(push to repository)
+docker push xxxxxx.dkr.ecr.eu-central-1.amazonaws.com/myimagerepo:latest
+
+
 
 
 
