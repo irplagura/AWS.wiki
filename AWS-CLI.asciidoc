@@ -9,6 +9,9 @@ aws configure list
 aws cloudformation describe-stacks --stack-name CodeDeployStack --queryt "Stacks[0].StackStatus" --output text
 
 
+### S3
+aws s3 mb s3://mynewbucket-2019 --region eu-west-2
+
 # Docker
 Authenticate to your docker registry
 ensure you have registry role added for the user running this command
