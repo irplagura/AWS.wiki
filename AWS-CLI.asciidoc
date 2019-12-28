@@ -36,5 +36,6 @@ sam-template.yml - output of the command
 
 sam deploy --template-file ./sam-template.yml --stack-name mystack --capabilities CAPABILITY_IAM
 
+*capabilities - create required IAM role for you
 
 
