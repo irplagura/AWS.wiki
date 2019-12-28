@@ -26,8 +26,15 @@ docker tag mydockerrepo:latest xxxxxx.dkr.ecr.eu-cental-1.amazonaws.com/mydocker
 (push to repository)
 docker push xxxxxx.dkr.ecr.eu-central-1.amazonaws.com/myimagerepo:latest
 
+#SAM 
+Serverless Application Model
 
+sam package --template-file ./lambda.yml --output-template-file sam-template.yml --s3-bucket cfsambucket
 
+lambda.yml - cloud formation template file
+sam-template.yml - output of the command
+
+sam deploy --template-file ./sam-template.yml --stack-name mystack --capabilities CAPABILITY_IAM
 
 
 
